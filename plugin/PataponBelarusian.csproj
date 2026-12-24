@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework><AssemblyName>PataponBelarusian</AssemblyName><Version>1.0.0</Version><LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType><AllowUnsafeBlocks>true</AllowUnsafeBlocks><GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath><OutputPath>..\build\plugin\</OutputPath>
+    <BepInExDir Condition="'$(BepInExDir)'==''">C:\Program Files (x86)\Steam\steamapps\common\PATAPON12_REPLAY\BepInEx</BepInExDir><Core>$(BepInExDir)\core</Core><Io>$(BepInExDir)\interop</Io><NoWarn>NU1701;MSB3277;CS0436</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Core)\BepInEx.Core.dll;$(Core)\BepInEx.Unity.IL2CPP.dll;$(Core)\BepInEx.Unity.Common.dll;$(Core)\Il2CppInterop.Runtime.dll;$(Core)\Il2CppInterop.Common.dll;$(Core)\0Harmony.dll;$(Core)\MonoMod.RuntimeDetour.dll;$(Core)\MonoMod.Utils.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Io)\Assembly-CSharp.dll;$(Io)\Il2Cppmscorlib.dll;$(Io)\Il2CppSystem*.dll;$(Io)\UnityEngine*.dll;$(Io)\Unity.*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

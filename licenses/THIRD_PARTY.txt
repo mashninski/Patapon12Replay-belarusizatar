@@ -1,0 +1,34 @@
+ПРАГРАМЫ І ШРЫФТЫ ІНШЫХ АЎТАРАЎ / THIRD-PARTY SOFTWARE AND FONTS
+
+BepInEx 6.0.0-be.738 (BepInExPack_Patapon 6.0.75301, Thunderstore) — LGPL-2.1 — https://github.com/BepInEx/BepInEx
+UnityDoorstop 4 (winhttp.dll) — LGPL-2.1 — https://github.com/NeighTools/UnityDoorstop
+Il2CppInterop — LGPL-3.0 — https://github.com/BepInEx/Il2CppInterop
+  (Il2CppInterop.Runtime.dll — зьмененая вэрсія / modified build: https://github.com/owodzeg/Il2CppInterop/commit/b459aa07ecef75b71363f4dd7dbf49f041019bc3)
+Dobby (dobby.dll) — Apache-2.0 — https://github.com/jmpews/Dobby
+.NET Runtime (dotnet/) — MIT, (c) .NET Foundation and Contributors — https://github.com/dotnet/runtime
+HarmonyX (0Harmony.dll) — MIT, (c) 2017 Andreas Pardeike — https://github.com/BepInEx/HarmonyX
+MonoMod — MIT, (c) 2015-2020 0x0ade — https://github.com/MonoMod/MonoMod
+Mono.Cecil — MIT, (c) 2008-2015 Jb Evain, 2008-2011 Novell, Inc. — https://github.com/jbevain/cecil
+Cpp2IL, LibCpp2IL, StableNameDotNet, WasmDisassembler, Disarm — MIT, (c) Samboy063 — https://github.com/SamboyCoding/Cpp2IL
+AsmResolver — MIT, (c) Washi — https://github.com/Washi1337/AsmResolver
+AssetRipper.CIL, AssetRipper.Primitives — MIT, (c) ds5678 — https://github.com/AssetRipper
+Iced — MIT, (c) 2018-present iced project and contributors — https://github.com/icedland/iced
+Capstone.NET (Gee.External.Capstone.dll) — MIT, (c) Ahmed Garhy — https://github.com/9ee1/Capstone.NET
+SemanticVersioning — MIT, (c) Adam Reeve — https://github.com/adamreeve/semver.net
+
+Шрыфты / Fonts: Pata Bold — уласны шрыфт праекту / made for this project (SIL OFL 1.1);
+Rubik, Ruslan Display, Kurale — SIL OFL 1.1.
+
+Праграмы ўзятыя з архіву BepInExPack_Patapon бяз зьменаў. / Programs are unmodified copies from BepInExPack_Patapon.
+У BepInEx.cfg толькі выключанае акно кансолі. / Only the console window is switched off in BepInEx.cfg.
+
+MIT License: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.

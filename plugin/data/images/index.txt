@@ -1,0 +1,279 @@
+tex Px/Launcher/Special/EN/sp_allclear_text.tga
+fill 0 0 2048 192 0 0 0 0
+png 142 5 01.png
+fill 0 192 2048 192 0 0 0 0
+png 680 199 02.png
+tex Px/Launcher/Special/EN/sp_clear.tga
+fill 0 0 3584 736 0 0 0 0
+png 678 0 03.png
+tex Px/Launcher/Special/EN/sp_gameover.tga
+fill 0 0 3584 512 0 0 0 0
+png 895 0 04.png
+tex Px/Launcher/Special/EN/sp_logo_01.tga
+fill 790 312 590 104 0 0 0 255
+png 801 325 05.png
+fill 440 428 1300 384 0 0 0 255
+png 446 436 06.png
+png 621 651 07.png
+tex Px/Launcher/Special/EN/sp_menu_back_01.tga
+fill 0 0 492 92 0 0 0 0
+png 136 8 08.png
+tex Px/Launcher/Special/EN/sp_result_new.tga
+fill 90 0 166 64 0 0 0 0
+png 91 0 09.png
+tex Px/Launcher/Title/EN/title_menu_firststart_01.tga
+fill 0 0 1652 160 0 0 0 0
+png 424 21 10.png
+tex Px/Launcher/Title/EN/title_menu_quit_01.tga
+fill 0 0 800 132 0 0 0 0
+png 235 0 11.png
+tex Px/Launcher/Title/EN/title_menu_setting_01.tga
+fill 0 0 800 132 0 0 0 0
+png 232 0 12.png
+tex Px/Launcher/Title/EN/title_menu_special_01.tga
+fill 0 0 800 132 0 0 0 0
+png 103 0 13.png
+tex Px/Launcher/Title/EN/title_setting_text_01.tga
+fill 0 0 612 128 0 0 0 0
+png 117 13 14.png
+tex Px/Launcher/Special/EN/sp_manual.tga
+clean 780 110 2200 140 60
+png 1122 96 15.png
+fill 180 305 3480 108 0 0 0 255
+png 225 341 16.png
+fill 190 440 3460 1110 228 232 228 255
+png 224 469 17.png
+fill 180 1585 3480 190 238 242 238 255
+png 221 1606 18.png
+tex Assets/AddressableMediaData/P1/Localize/EN/titledata/title_labo02_0.tga
+fill 192 2176 1024 576 0 0 0 0
+png 282 2222 19.png
+png 344 2390 20.png
+png 508 2558 21.png
+tex Assets/AddressableMediaData/P2/Localize/EN/titledata/title_labo02_0.tga
+fill 192 2176 1024 576 0 0 0 0
+png 282 2222 19.png
+png 344 2390 20.png
+png 508 2558 21.png
+fill 0 256 1472 192 0 0 0 0
+png 11 277 22.png
+tex Assets/AddressableMediaData/P1/Localize/EN/titledata/title_labo02_1.tga
+clean 300 258 3280 166 30
+png 600 297 23.png
+clean 860 480 2100 1230 26
+png 1287 504 24.png
+png 1246 614 25.png
+png 1248 729 26.png
+png 1263 835 27.png
+png 1085 947 28.png
+png 1310 1059 29.png
+png 1334 1254 30.png
+png 1256 1365 31.png
+png 1232 1479 32.png
+png 1292 1585 33.png
+clean 1590 1722 720 218 34
+png 1541 1797 34.png
+copy 1600 1756 700 172 752 3125
+png 692 3161 35.png
+fill 160 3590 860 470 0 0 0 0
+png 131 3748 36.png
+tex Assets/AddressableMediaData/P2/Localize/EN/titledata/title_labo02_1.tga
+soft 505 276 880 162 12
+png 470 335 37.png
+soft 24 570 1826 512 5
+png 24 652 38.png
+soft 24 1132 1826 672 5
+png 24 1214 39.png
+soft 24 2170 1826 684 5
+png 24 2256 40.png
+soft 630 3126 620 138 60
+png 615 3198 41.png
+soft 2395 276 880 162 70
+png 2360 316 42.png
+soft 1914 570 1826 512 24
+png 1914 632 43.png
+soft 1914 1132 1826 672 24
+png 1914 1194 44.png
+soft 1914 2170 1826 684 24
+png 1914 2238 45.png
+soft 2520 3126 620 138 150
+png 2490 3157 46.png
+soft 496 3742 622 138 255
+png 462 3788 47.png
+tex Assets/AddressableMediaData/P1/Localize/EN/headquarters/uconfig.tga
+fill 36 640 1262 176 0 0 0 255
+png 411 640 48.png
+tex Assets/AddressableMediaData/P1/Localize/EN/tips/tisp_push.tga
+fill 0 0 1160 192 0 0 0 0
+png 117 43 49.png
+tex Assets/AddressableMediaData/P1/Localize/EN/tips/tisp_push_STEAM.tga
+fill 0 0 1160 192 0 0 0 0
+png 117 43 49.png
+tex Assets/AddressableMediaData/P1/Localize/EN/worldmapdata/worldmap_window0.tga
+clean 176 72 1740 252 34
+png 458 72 50.png
+tex Assets/AddressableMediaData/P2/Localize/EN/headquarters/uconfig.tga
+fill 36 640 1262 176 0 0 0 255
+png 411 640 48.png
+tex Assets/AddressableMediaData/P2/Localize/EN/tips/tisp_push.tga
+fill 0 0 1160 192 0 0 0 0
+png 117 43 49.png
+tex Assets/AddressableMediaData/P2/Localize/EN/tips/tisp_push_STEAM.tga
+fill 0 0 1160 192 0 0 0 0
+png 117 43 49.png
+tex Assets/AddressableMediaData/P2/Localize/EN/worldmapdata/worldmap_window0.tga
+clean 176 72 1740 252 34
+png 458 72 50.png
+tex Assets/AddressableMediaData/P2/Localize/EN/evolutionmapdata/evol000.tga
+fill 240 112 1450 184 0 0 0 255
+png 378 113 51.png
+tex Assets/AddressableMediaData/P2/Localize/EN/gamedata/labomenu.tga
+fill 64 724 1016 380 0 0 0 0
+png 130 724 52.png
+fill 64 1108 960 360 0 0 0 0
+png 140 1108 53.png
+fill 64 1476 960 360 0 0 0 0
+png 140 1476 54.png
+fill 16 1892 576 140 0 0 0 0
+png 86 1892 55.png
+tex Assets/AddressableMediaData/P2/Localize/EN/gamedata/show_info0.tga
+fill 0 0 2048 1812 0 0 0 0
+png 770 8 56.png
+png 8 440 57.png
+png 598 1392 58.png
+png 8 880 59.png
+tex Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/show_info0.tga
+fill 0 0 1470 830 0 0 0 0
+png 4 8 60.png
+png 305 55 61.png
+png 588 65 62.png
+png 880 13 63.png
+png 1178 13 64.png
+png 16 467 65.png
+png 298 467 66.png
+png 588 420 67.png
+png 882 467 68.png
+fill 8 890 980 392 0 0 0 0
+png 162 900 69.png
+fill 8 1384 1230 430 0 0 0 0
+png 73 1390 70.png
+tex Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/loadinggroupcmn.bnd/texturelist.bnd/system.texls/show_info0.tga
+fill 0 0 1470 830 0 0 0 0
+png 4 8 60.png
+png 305 55 61.png
+png 588 65 62.png
+png 880 13 63.png
+png 1178 13 64.png
+png 16 467 65.png
+png 298 467 66.png
+png 588 420 67.png
+png 882 467 68.png
+fill 8 890 980 392 0 0 0 0
+png 162 900 69.png
+fill 8 1384 1230 430 0 0 0 0
+png 73 1390 70.png
+tex Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/loadinggroupcmn.bnd/texturelist.bnd/system.texls/labomenu.tga
+fill 8 712 950 216 0 0 0 0
+fill 8 1160 950 216 0 0 0 0
+png 23 749 71.png
+png 8 1180 72.png
+png 223 712 73.png
+png 200 1160 74.png
+png 418 712 75.png
+png 393 1160 76.png
+png 811 749 77.png
+png 792 1180 78.png
+fill 1032 712 950 216 0 0 0 0
+fill 1032 1160 950 216 0 0 0 0
+png 1047 749 79.png
+png 1032 1180 80.png
+png 1247 712 81.png
+png 1224 1160 82.png
+png 1442 712 83.png
+png 1417 1160 84.png
+png 1835 749 85.png
+png 1816 1180 86.png
+fill 8 1800 1112 240 0 0 0 0
+png 8 1814 87.png
+png 216 1800 88.png
+png 456 1800 89.png
+png 921 1814 90.png
+fill 500 988 600 149 0 0 0 255
+fill 440 1138 645 26 0 0 0 0
+png 630 1024 91.png
+fill 440 1588 645 20 0 0 0 0
+tex Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/labomenu.tga
+fill 8 712 950 216 0 0 0 0
+fill 8 1160 950 216 0 0 0 0
+png 23 749 71.png
+png 8 1180 72.png
+png 223 712 73.png
+png 200 1160 74.png
+png 418 712 75.png
+png 393 1160 76.png
+png 811 749 77.png
+png 792 1180 78.png
+fill 1032 712 950 216 0 0 0 0
+fill 1032 1160 950 216 0 0 0 0
+png 1047 749 79.png
+png 1032 1180 80.png
+png 1247 712 81.png
+png 1224 1160 82.png
+png 1442 712 83.png
+png 1417 1160 84.png
+png 1835 749 85.png
+png 1816 1180 86.png
+fill 8 1800 1112 240 0 0 0 0
+png 8 1814 87.png
+png 216 1800 88.png
+png 456 1800 89.png
+png 921 1814 90.png
+fill 500 988 600 149 0 0 0 255
+fill 440 1138 645 26 0 0 0 0
+png 630 1024 91.png
+fill 440 1588 645 20 0 0 0 0
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_r02 0.00391 0.56641 0.08984 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx v_r03 0.09766 0.56641 0.18359 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_r04 0.19141 0.56641 0.27734 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx r_r05 0.37891 0.56641 0.46484 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx f_r01 0.28516 0.56641 0.37109 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx b_r06 0.28516 0.56641 0.37109 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_r05 0.50391 0.56641 0.58984 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx v_r04 0.59766 0.56641 0.68359 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_r06 0.69141 0.56641 0.77734 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx r_r06 0.87891 0.56641 0.96484 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx f_r02 0.78516 0.56641 0.87109 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx b_r07 0.78516 0.56641 0.87109 0.67188 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_y02 0.00391 0.34766 0.08984 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx v_y03 0.09766 0.34766 0.18359 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_y04 0.19141 0.34766 0.27734 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx r_y05 0.37891 0.34766 0.46484 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx f_y01 0.28516 0.34766 0.37109 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx b_y06 0.28516 0.34766 0.37109 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_y05 0.50391 0.34766 0.58984 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx v_y04 0.59766 0.34766 0.68359 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_y06 0.69141 0.34766 0.77734 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx r_y06 0.87891 0.34766 0.96484 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx f_y02 0.78516 0.34766 0.87109 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx b_y07 0.78516 0.34766 0.87109 0.45312 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_w02 0.00391 0.87891 0.09766 0.99609 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx v_w03 0.10547 0.87891 0.21484 0.99609 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx e_w04 0.22266 0.87891 0.31641 0.99609 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx r_w05 0.44141 0.87891 0.54688 0.99609 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx f_w01 0.32422 0.87891 0.43359 0.99609 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/systemdata.bnd/sound.dat/fever.gxx b_w06 0.32422 0.87891 0.43359 0.99609 - -
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 01_m 0.00195 0.00391 0.14258 0.19531 5.58 41.58
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 02_i 0.14453 0.00391 0.28516 0.19531 5.10 41.10
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 03_s 0.28711 0.00391 0.42773 0.19531 7.64 43.64
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 04_s 0.14453 0.00391 0.28516 0.19531 13.41 49.41
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 05_i 0.42969 0.00391 0.57031 0.19531 -4.75 31.25
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 06_o 0.57227 0.00391 0.71289 0.19531 17.72 53.72
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 07_n 0.00195 0.20508 0.14258 0.39648 14.44 50.44
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 08_c 0.14453 0.20508 0.28516 0.39648 10.03 46.03
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 09_o 0.28711 0.20508 0.42773 0.39648 4.38 40.38
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 10_m 0.42969 0.20508 0.57031 0.39648 3.22 39.22
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 11_p 0.28711 0.20508 0.42773 0.39648 5.19 41.19
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 12_l 0.42969 0.20508 0.57031 0.39648 9.03 45.03
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 13_e 0.28711 0.20508 0.42773 0.39648 21.00 57.00
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 14_t 0.42969 0.00391 0.57031 0.19531 19.85 55.85
+quad Assets/AddressableMediaData/P1/Gx/loadinggroup/gamedata.bnd/loadinggroupcmn.bnd/modellist.bnd/game.mdll/mcomp_anime0.gxx 15_e 0.68359 0.34180 0.68555 0.34375 - -
