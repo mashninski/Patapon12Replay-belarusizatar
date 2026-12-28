@@ -6,14 +6,14 @@
 
 **Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
 
-**Вэрсія перакладу:** 1.0 · **Гульня:** зборка Steam 21020115, Windows
+**Вэрсія перакладу:** 1.0 · **Гульня:** Steam build 21020115, Windows · **[⬇️ Спампаваць](https://github.com/mashninski/Patapon12Replay-belarusizatar/releases/latest/download/Patapon12Replay_Belarusian_v1.0.zip)** (38 МБ)
 
 <br>
 
 ### Як усталяваць
 
-1. Спампуй **Patapon12Replay_Belarusian_v1.0.zip** з [апошняга рэлізу](https://github.com/mashninski/Patapon12Replay-belarusizatar/releases/latest) і распакуй цалкам у любую папку.
-2. Зачыні гульню і двойчы пстрыкні `Install.bat`. Усталёўшчык сам знойдзе гульню ў Steam. Калі не знойдзе, спытае папку з `PATAPON12_REPLAY.exe`.
+1. Спампуй архіў і распакуй цалкам у любую папку.
+2. Зачыні гульню і двойчы пстрыкні `Install.bat`. Усталёўшчык сам знойдзе гульню ў Steam. Калі ня знойдзе, спытае папку з `PATAPON12_REPLAY.exe`.
 3. Запускай гульню праз Steam, як звычайна.
 
 **Першы запуск даўжэйшы на хвіліну-дзьве і патрабуе інтэрнэту:** загрузчык BepInEx рыхтуе свае файлы і спампоўвае бібліятэкі Unity з `unity.bepinex.dev`.
@@ -35,14 +35,19 @@
 - **Пераклад зьнік або пасьля абнаўленьня частка тэксту па-ангельску.** Запусьці `Install.bat` яшчэ раз; новыя радкі дадасьць наступная вэрсія.
 - **Steam Deck / Linux.** Не правяралася.
 
-**Выдаліць:** `Uninstall.bat` з гэтага ж архіву. Захаваньні не чапаюцца.
+<br>
+
+### Як выдаліць
+
+Зачыні гульню і двойчы пстрыкні `Uninstall.bat` з гэтага ж архіва. Ангельская мова вернецца, захаваньні не чапаюцца.
 
 <br>
 
 ### Вядомыя абмежаваньні
 
 - Лягатыпы, прававыя тэксты, тытры і выгукі, намаляваныя ў відэа, засталіся як у арыгінале.
-- Поўнага праходжаньня гульняў з перакладам не было. Памылкі пішы ў Issues: месца ў гульні, цытата, па магчымасьці скрыншот.
+- Поўнага праходжаньня гульняў з перакладам не было.
+- Пра памылкі пішы ў [Issues](https://github.com/mashninski/Patapon12Replay-belarusizatar/issues): месца ў гульні, цытата, па магчымасьці скрыншот.
 
 <br>
 
@@ -51,13 +56,21 @@
 <details>
 <summary>Как установить</summary>
 
-Распакуйте архив целиком, закройте игру, дважды щёлкните `Install.bat` и запускайте игру через Steam. Первый запуск на минуту-две дольше и требует интернета. Белорусский занимает место английского: если выбран другой язык, переключите в настройках. Файлы игры и сохранения не меняются. Удаление: `Uninstall.bat`. Только Windows.
+1. Скачайте архив по ссылке «Спампаваць» выше и полностью распакуйте в любую папку.
+2. Закройте игру и дважды щёлкните `Install.bat`. Установщик сам найдёт игру в Steam или спросит папку с `PATAPON12_REPLAY.exe`.
+3. Запускайте игру через Steam. Первый запуск на минуту-две дольше и требует интернета. Белорусский занимает место английского: если выбран другой язык, переключите в настройках.
+
+Файлы игры и сохранения не меняются: перевод подключается через BepInEx. Удаление: `Uninstall.bat`. «Отказано в доступе»: запустите `Install.bat` от имени администратора. Только Windows.
 </details>
 
 <details>
 <summary>How to install</summary>
 
-Extract the whole archive, close the game, double-click `Install.bat` and start the game from Steam. The first start takes a minute or two longer and needs internet. Belarusian takes the place of English: if the game uses another language, switch in the options. Game files and saves are not changed. Uninstall: `Uninstall.bat`. Windows only.
+1. Download the archive via the «Спампаваць» link above and extract all of it to any folder.
+2. Close the game and double-click `Install.bat`. It finds the game in your Steam libraries or asks for the folder with `PATAPON12_REPLAY.exe`.
+3. Start the game from Steam. The first start takes a minute or two longer and needs internet. Belarusian takes the place of English: if the game uses another language, switch in the options.
+
+Game files and saves are not changed: the translation is loaded through BepInEx. Uninstall: `Uninstall.bat`. "Access denied": run `Install.bat` as administrator. Windows only.
 </details>
 
 <br>
@@ -84,6 +97,6 @@ dotnet build plugin/PataponBelarusian.csproj -c Release -p:BepInExDir="<папк
 
 ### Ліцэнзіі
 
-Пераклад: CC BY-SA 4.0, код: MIT, шрыфты: SIL OFL 1.1 ([LICENSE.md](LICENSE.md)). У архіве: BepInEx, Unity Doorstop (LGPL-2.1), Il2CppInterop (LGPL-3.0), .NET, HarmonyX, MonoMod, Mono.Cecil, Cpp2IL ды іншыя (гл. `LICENSES.txt`).
+Пераклад — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), код — MIT, шрыфты — SIL OFL 1.1 ([LICENSE.md](LICENSE.md)). У архіве: BepInEx, Unity Doorstop (LGPL-2.1), Il2CppInterop (LGPL-3.0), .NET, HarmonyX, MonoMod, Mono.Cecil, Cpp2IL ды іншыя (гл. `LICENSES.txt`).
 
 "Patapon" is a trademark of Sony Interactive Entertainment. This is an unofficial fan work, not affiliated with or endorsed by the rights holders. Патрэбная ўласная копія гульні.
