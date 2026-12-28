@@ -17,4 +17,4 @@ ACCESS DENIED: right-click the .bat file and choose "Run as administrator".
 Patapon is a trademark of Sony Interactive Entertainment. This is an unofficial fan work.
 Not affiliated with the rights holders; you need your own copy of the game. The archive contains no
 game text, fonts or art. It will be taken down at the publisher's first request.
-Third-party software and fonts: see LICENSES.txt. Made with the help of Claude (Anthropic).
+Third-party software and fonts: see LICENSES.txt.
