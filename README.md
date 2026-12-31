@@ -6,7 +6,7 @@
 
 **Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
 
-**Вэрсія перакладу:** 1.0 · **Гульня:** Steam build 21020115, Windows · **[⬇️ Спампаваць](https://github.com/mashninski/Patapon12Replay-belarusizatar/releases/latest/download/Patapon12Replay_Belarusian_v1.0.zip)** (38 МБ)
+**Вэрсія перакладу:** 1.1 · **Гульня:** Steam build 21020115, Windows · **[⬇️ Спампаваць](https://github.com/mashninski/Patapon12Replay-belarusizatar/releases/latest/download/Patapon12Replay_Belarusian_v1.1.zip)** (38 МБ)
 
 <br>
 

@@ -1,7 +1,7 @@
 // Беларуская лякалізацыя PATAPON 1+2 REPLAY. Файлы гульні не зьмяняюцца: радкі і літары падстаўляюцца ў памяці.
 using System; using System.Collections.Generic; using System.IO; using System.Text;
 using BepInEx; using BepInEx.Logging; using BepInEx.Unity.IL2CPP; using HarmonyLib; using UnityEngine; using UnityEngine.SceneManagement;
-[BepInPlugin("by.mashninski.patapon", "Patapon Belarusian", "1.0.0")]
+[BepInPlugin("by.mashninski.patapon", "Patapon Belarusian", "1.1.0")]
 public class Plugin : BasePlugin {
     internal static ManualLogSource L; internal static string Data;
     public override void Load() {

@@ -4,10 +4,19 @@ internal static class Live {
     static readonly Regex drum = new("^(?=.*(PON|PATA|DON|CHAKA|PO))[PATONCHKDＰＡＴＯＮＣＨＫＤ\\s!?♪～~…./\\-]+$", RegexOptions.Compiled);
     static readonly Dictionary<string, string> seen = new(); static readonly Dictionary<char, char> map = new() { ['P'] = 'П', ['A'] = 'А', ['T'] = 'Т', ['O'] = 'О', ['N'] = 'Н', ['K'] = 'К', ['D'] = 'Д' };
     static readonly bool log = System.IO.File.Exists(System.IO.Path.Combine(Plugin.Data, "log.txt"));
+    /// <summary>Лік, які гульня складае сама: «2,00 sec» у стане атраду, «Lv 3».</summary>
+    static readonly Regex sec = new(@"^(\s*[\d.,]+) sec$", RegexOptions.Compiled), lv = new(@"^Lv\.?\s*(\d+)$", RegexOptions.Compiled);
     internal static string Fix(string s) {
         if (string.IsNullOrEmpty(s) || s.Length > 400) return null; if (seen.TryGetValue(s, out var r)) return r; if (seen.Count > 5000) seen.Clear();
-        if (drum.IsMatch(Wide(s))) { var b = new StringBuilder(Wide(s)).Replace("CH", "Ч"); for (int i = 0; i < b.Length; i++) if (map.TryGetValue(b[i], out var c)) b[i] = c; r = b.ToString(); } else r = Strings.Get(s);
+        if (drum.IsMatch(Wide(s))) { var b = new StringBuilder(Wide(s)).Replace("CH", "Ч"); for (int i = 0; i < b.Length; i++) if (map.TryGetValue(b[i], out var c)) b[i] = c; r = b.ToString(); } else r = Strings.Get(s) ?? (sec.IsMatch(s) ? sec.Replace(s, "$1 с") : lv.IsMatch(s) ? lv.Replace(s, "Узр. $1") : null);
+        r = Fit(r ?? s);
         if (r == s) r = null; if (log) Plugin.L.LogInfo("live " + s.Replace("\n", "\\n") + " → " + r); return seen[s] = r;
+    }
+    static readonly Regex tag = new("<[^<>]*>", RegexOptions.Compiled);
+    /// <summary>Радок кнопак унізе — адзін радок без пераносу, і доўгі вылазіць за правы край («Адпусьціць» у штабе). Лічым шырыню (экран — 1280) і сьцінаем прамежкі й двукроп’і, а калі й гэтага мала — прамежкі яшчэ раз. Літары не драбнеюць.</summary>
+    static string Fit(string s) {
+        if (!s.StartsWith("<sprite name=") || !s.Contains('：')) return s; int n = s.Count(c => c == '：'), l = tag.Replace(s, "").Count(char.IsLetter); double w = 91.5 * n + 11.8 * l;
+        if (w <= 1215) return s; s = s.Replace("　", "  ").Replace("：", ": "); return w - 16 * n <= 1190 ? s : s.Replace("  ", " ");
     }
     static string Wide(string s) { var b = new StringBuilder(s); for (int i = 0; i < b.Length; i++) if (b[i] >= 'Ａ' && b[i] <= 'Ｚ') b[i] = (char)(b[i] - 0xFEE0); return b.ToString(); }
     internal static void Text(ref string __0) { try { var r = Fix(__0); if (r != null) __0 = r; } catch { } }
